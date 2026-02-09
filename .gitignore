@@ -1,0 +1,40 @@
+# =========================
+# Python bytecode & cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Temporary files
+# =========================
+# *.tmp
+# *.bak
+# *.swp
+
+# =========================
+# Build / distribution
+# =========================
+# build/
+# dist/
+# *.egg-info/
+
